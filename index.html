@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mohammed Abbas J – Portfolio</title>
+<meta name="claude:search" content="Portfolio of Mohammed Abbas J, an electronics and communication engineering student interested in embedded systems and IoT. Hero with stats, education journey, skill tiles, internships, featured ESP32 and Arduino projects, certifications, achievements and contact links. Animated card layout with light and dark themes.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#eef6f1;--card:#ffffff;--text:#0f2218;--muted:#4f6b5c;--accent:#0a7d4b;--accent2:#c77a00;--line:#cfe3d7;--hero1:#04150d;--hero2:#0b5d3b;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#06100b;--card:#0d1c14;--text:#dff5e8;--muted:#8fb09c;--accent:#3dffa0;--accent2:#ffb347;--line:#17382a;--hero1:#04150d;--hero2:#0a4a2e;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#06100b;--card:#0d1c14;--text:#dff5e8;--muted:#8fb09c;--accent:#3dffa0;--accent2:#ffb347;--line:#17382a;--hero1:#04150d;--hero2:#0a4a2e;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent);text-decoration:none}
+nav{position:sticky;top:0;z-index:10;background:var(--hero1);display:flex;justify-content:space-between;align-items:center;padding:12px 24px;flex-wrap:wrap;gap:8px}
+nav b{color:#fff;font-size:18px}
+nav div{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:#bfe9d1;font-size:14px;font-weight:600}
+nav a:hover{color:#fff}
+.hero{background:linear-gradient(rgba(61,255,160,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(61,255,160,.07) 1px,transparent 1px),linear-gradient(135deg,var(--hero1),var(--hero2));background-size:32px 32px,32px 32px,auto;color:#fff;text-align:center;padding:80px 20px 70px}
+.hero h1{font-size:clamp(34px,7vw,56px);margin:0 0 12px}
+.hero p{max-width:700px;margin:0 auto 26px;color:#d6f3e3;font-size:18px}
+.btn{display:inline-block;background:#fff;color:var(--hero1);font-weight:700;padding:12px 26px;border-radius:99px;margin:4px}
+.btn.o{background:transparent;color:#fff;border:1.5px solid #fff}
+.stats{max-width:900px;margin:-38px auto 0;padding:0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;position:relative}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;text-align:center;padding:16px;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.stat b{display:block;font-size:30px;color:var(--accent)}
+.stat span{color:var(--muted);font-size:14px}
+main{max-width:1000px;margin:0 auto;padding:0 20px 40px}
+section{padding:48px 0 0}
+h2,.hero h1,nav b{font-family:ui-monospace,"SFMono-Regular",Consolas,"Courier New",monospace}
+h2{text-align:center;font-size:28px;margin:0 0 26px}
+h2::after{content:"";display:block;width:60px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--accent),var(--accent2));margin:10px auto 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(0,0,0,.1)}
+.card h3{margin:0 0 4px;font-size:18px}
+.card p{margin:6px 0 0;color:var(--muted);font-size:15px}
+.ico{font-size:30px;display:block;margin-bottom:6px}
+.tag{display:inline-block;font-size:12px;font-weight:600;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent);border-radius:99px;padding:3px 11px;margin:10px 6px 0 0}
+.sub{color:var(--muted);font-size:14px}
+.skill{text-align:center;padding:16px}
+.skill .ico{font-size:34px}
+.skill h3{font-size:15px}
+.tl{max-width:100%;margin:0 auto}
+.tl2{position:relative;max-width:1000px;margin:0 auto}
+.tl2::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:3px;background:var(--accent);transform:translateX(-50%)}
+.tl2 .card{width:calc(50% - 30px);margin-bottom:28px;position:relative}
+.tl2 .card:nth-child(odd){margin-right:auto;text-align:right}
+.tl2 .card:nth-child(even){margin-left:auto}
+.tl2 .card::after{content:"";position:absolute;top:26px;width:14px;height:14px;border-radius:50%;background:var(--accent2)}
+.tl2 .card:nth-child(odd)::after{right:-37px}
+.tl2 .card:nth-child(even)::after{left:-37px}
+@media (max-width:700px){.tl2::before{left:10px}.tl2 .card{width:calc(100% - 34px);margin-left:auto!important;margin-right:0!important;text-align:left!important}.tl2 .card::after{left:-31px!important;right:auto!important}}
+.tl .card{margin-bottom:16px}
+.about{max-width:760px;margin:0 auto;text-align:center;color:var(--muted);font-size:17px}
+ul{margin:8px 0 0;padding-left:20px;color:var(--muted);font-size:15px}
+.contact{text-align:center;background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;border-radius:18px;padding:44px 20px}
+.contact h2{color:#fff}.contact h2::after{background:#fff}
+.contact p{margin:6px 0}.contact a{color:#fff;font-weight:600;text-decoration:underline}.contact a.btn{color:var(--hero1);text-decoration:none;margin-top:14px}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:26px 16px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav><b>Mohammed Abbas J</b><div><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certs">Certifications</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+<h1>Hi, I’m Mohammed Abbas J</h1>
+<p>Electronics and Communication Engineering student with a passion for Embedded Systems and IoT. I like building real hardware, learning new technologies and solving practical problems.</p>
+<a class="btn" href="#projects">Explore My Work</a><a class="btn o" href="#contact">Contact Me</a>
+</header>
+
+<div class="stats">
+<div class="stat"><b>4</b><span>Projects</span></div>
+<div class="stat"><b>2</b><span>Internships</span></div>
+<div class="stat"><b>3</b><span>NPTEL Courses</span></div>
+</div>
+
+<main>
+<section id="about">
+<h2>About Me</h2>
+<p class="about">I am a final-year B.E. student at K.S. Rangasamy College of Technology. I enjoy working with ESP32 and Arduino, from small analog circuits to embedded sensor systems. I am looking for a role in the electronics industry where I can use my engineering knowledge, gain hands-on experience and grow through teamwork and continuous learning.</p>
+</section>
+
+<section id="education">
+<h2>Education Journey</h2>
+<div class="tl2">
+<div class="card"><h3>B.E. Electronics &amp; Communication Engineering</h3><p>K.S. Rangasamy College of Technology, Tiruchengode (Anna University)</p><p>Expected May 2027 · CGPA 8.23 (up to 6th semester)</p></div>
+<div class="card"><h3>Higher Secondary (HSC)</h3><p>Government Higher Secondary School, Sellappampatti, Namakkal</p><p>March 2023 · 79%</p></div>
+<div class="card"><h3>Secondary (SSLC)</h3><p>Municipal High School, Fort, Namakkal</p><p>March 2021 · 100%</p></div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Technical Skills</h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr))">
+<div class="card skill"><span class="ico">💻</span><h3>C Programming</h3></div>
+<div class="card skill"><span class="ico">🐍</span><h3>Python</h3></div>
+<div class="card skill"><span class="ico">📶</span><h3>ESP32</h3></div>
+<div class="card skill"><span class="ico">🔌</span><h3>Arduino</h3></div>
+<div class="card skill"><span class="ico">⚡</span><h3>Embedded Systems</h3></div>
+<div class="card skill"><span class="ico">📊</span><h3>MATLAB</h3></div>
+<div class="card skill"><span class="ico">🧪</span><h3>Multisim</h3></div>
+<div class="card skill"><span class="ico">🛠️</span><h3>KiCad</h3></div>
+</div>
+</section>
+
+<section id="experience">
+<h2>Internship Experience</h2>
+<div class="tl">
+<div class="card"><h3>Internship Trainee</h3><p class="sub">Rennova Innovation &amp; Solutions Pvt. Ltd., Hosur · Sep 2026 – Oct 2026</p><ul><li>Assembled Battery Cell Simulator equipment and BMS board testing equipment.</li><li>Gained hands-on exposure to test setups.</li></ul></div>
+<div class="card"><h3>Embedded System Developer Virtual Internship</h3><p class="sub">AICTE – EduSkills, Remote · Jan 2026 – Mar 2026</p><ul><li>Completed the 10-week virtual internship on embedded system development.</li></ul></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Featured Projects</h2>
+<div class="grid">
+<div class="card"><span class="ico">🌡️</span><h3>Smart Atmospheric Tracker</h3><p>Portable monitor using ESP32 and BMP280 for temperature and pressure, with OLED display, Wi-Fi, Bluetooth and a rechargeable battery.</p><span class="tag">ESP32</span><span class="tag">BMP280</span></div>
+<div class="card"><span class="ico">🎙️</span><h3>Intercom Circuit</h3><p>Two-way analog intercom using an LM386 amplifier for real-time voice communication.</p><span class="tag">LM386</span><span class="tag">Analog</span></div>
+<div class="card"><span class="ico">🔊</span><h3>MOSFET Audio Amplifier</h3><p>IRFZ44N based amplifier that boosts audio signals and drives a speaker.</p><span class="tag">IRFZ44N</span><span class="tag">Analog</span></div>
+<div class="card"><span class="ico">📡</span><h3>Arduino SONAR System</h3><p>HC-SR04 ultrasonic sensor for obstacle detection, shown on a radar-style screen in Processing.</p><span class="tag">Arduino</span><span class="tag">Processing</span></div>
+</div>
+</section>
+
+<section id="certs">
+<h2>Certifications</h2>
+<div class="grid">
+<div class="card"><span class="ico">📡</span><h3>Introduction to Industry 4.0 and IoT</h3><p>NPTEL</p></div>
+<div class="card"><span class="ico">🔐</span><h3>Privacy and Security in Online Social Media</h3><p>NPTEL</p></div>
+<div class="card"><span class="ico">🤝</span><h3>Human Computer Interaction</h3><p>NPTEL</p></div>
+<div class="card"><span class="ico">🧮</span><h3>Fundamentals of Data Structures and Algorithms</h3><p>Infosys Springboard</p></div>
+<div class="card"><span class="ico">📈</span><h3>MATLAB Onramp</h3><p>MathWorks</p></div>
+<div class="card"><span class="ico">🏅</span><h3>IETE Member</h3><p>Institution of Electronics and Telecommunication Engineers</p></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="contact">
+<h2>Let’s Build Something Together 🚀</h2>
+<p>Embedded Systems · IoT · Electronics</p>
+<p>📞 <a href="tel:+916369790361">+91 6369790361</a></p>
+<p>📧 <a href="mailto:abbasjohnbasha2006@gmail.com">abbasjohnbasha2006@gmail.com</a></p>
+<p>📍 Namakkal, Tamil Nadu</p>
+<p><a href="https://github.com/Mohammed-Abbas22">GitHub</a></p>
+<a class="btn" href="https://www.linkedin.com/in/mohammed-abbas-283093320">Connect on LinkedIn</a>
+</div>
+</section>
+</main>
+<footer>© 2026 Mohammed Abbas J · English, Tamil</footer>
+</body>
+</html>
